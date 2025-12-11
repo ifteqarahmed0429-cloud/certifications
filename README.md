@@ -1,2 +1,5 @@
-# certifications
-Gained hands-on experience building real-time data pipelines using AWS services including Kinesis, Glue, Redshift, Lambda, and S3. Learned ingestion, transformation, streaming analytics, and deploying end-to-end data workflows on AWS. 
+### 🎓 Real-Time Data Pipelines & Analytics on AWS  
+Completed: Dec 2025  
+Certificate: https://coursera.org/verify/JWFN1TTKHMQL
+
+Built streaming and batch data pipelines on AWS using Kinesis for ingestion, Glue for ETL, S3 for data lake storage, Redshift for analytics, and Lambda for serverless orchestration.
